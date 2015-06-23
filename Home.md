@@ -6,6 +6,8 @@ As everyone knows, Frontend includes three major elements: **HTML**, **CSS** and
 
 CookFrontend will teach you step by step from static to dynamic.
 
+You can found out the examples at the Cookfrontend github project.
+
 Let's start.
 
 
