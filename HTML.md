@@ -45,11 +45,21 @@ Nest structure not only shows the inheritance relation between tags but also def
 We will indent the tags with **tab** key according to the number of the parents they have. If it owns a parent, we indent it with 1 tag indentation at its beginning; if it owns two, we give it two and so forth.
 
 
-#### HTML Basic Elements
+#### Elements
+
+From the view of the markup language, tag is a syntax. But from the view of the browsers, tag indicates an element allowing them to style it with Cascade Style Sheet or script it with Javascript.
+
+There are lots of elements we can use. We can divide them into three different levels. 
+
+  * Basic
+  * Intermediate
+  * Advanced 
+
+##### HTML Basic Elements
 
 
 
 
-#### HTML Intermediate Elements
+##### HTML Intermediate Elements
 
-#### HTML Advance Elements
+##### HTML Advance Elements
