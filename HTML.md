@@ -232,6 +232,40 @@ Check the unorder result:
 
 ![Results](https://github.com/yudazilian/CookFrontend/blob/develop/pics/Screen%20Shot%202015-06-23%20at%203.01.45%20PM.png)
 
+List can contains another list too. Just put the whole children list into a list item of parent list.
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <ul>
+                <li>
+                    <ol>
+                        <li>Item 1</li>
+                        <li>Item 2</li>
+                        <li>Item 3</li>
+                    </ol>
+                </li>
+                <li>
+                    <ol>
+                        <li>Item 1</li>
+                        <li>Item 2</li>
+                        <li>Item 3</li>
+                    </ol>
+                </li>
+            </ul>
+        </body>
+    </html>
+    
+The result of the nested list.
+
+![Result](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%203.11.27%20PM.png)
+
+
+##### Links
+
 #### HTML Intermediate Elements
 
 #### HTML Advance Elements
