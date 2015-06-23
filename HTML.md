@@ -17,8 +17,10 @@ To see further information about HTML5, please click [here](https://en.wikipedia
 HTML consists of Markups which make it a markup language. The HTML Markup has several crucial components, including **tags**, **tags' attributes**,  **character-based data types**, **character references** and **entity references**. There is the document type declaration component which triggers standards mode rendering. (<!DOCTYPE html> is the most famous one for triggering the browsers to render HTML5.)
 
     
-    <tag attribute="value"></tag>
+    <tag attribute="value">tag's content</tag>
     
+
+The above one is how we describe a tag and its attributes. The tag syntax, however, will be   
 
 HTML Markup has nested structure as an example below:
 
@@ -35,10 +37,16 @@ HTML Markup has nested structure as an example below:
     
 From the above HTML document, we see a **Document Type Declaration** tells the browser that this HTML is made of HTML5.
 
-Besides the <!DOCTYPE html>, The html tag starts at <html> and end at </html>. Elements inside it are all included in the html tag which also called being nested.   
+Besides the <!DOCTYPE html>, The html tag starts at `<html>` and end at `</html>`. Elements inside it are all included in the html tag which also called being nested. Likewise, the title tag is nested in the `<head></head>`, the p tag is nested in the `<body></body>`.
+
+Elements who nest others are called **parent** of the those nested; elements who are nested are called children of the nesting.
+
+Nest structure not only shows the inheritance relation between tags but also defines the coding style for HTML. 
+We will indent the tags with **tab** key according to the number of the parents they have. If it owns a parent, we indent it with 1 tag indentation at its beginning; if it owns two, we give it two and so forth.
 
 
 #### HTML Basic Elements
+
 
 
 
