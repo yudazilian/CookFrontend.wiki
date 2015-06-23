@@ -126,7 +126,7 @@ Here come's the new result:
 
 ![Fixed Fact](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.45.50%20PM.png)
 
-What if I just want to make a line-break? Well, adding an <br>tag might be reach your demand.
+What if I just want to make a line-break? Well, adding an `<br>`tag might be reach your demand.
 
     
     <!DOCTYPE html>
@@ -143,6 +143,25 @@ What if I just want to make a line-break? Well, adding an <br>tag might be reach
 View the affect: 
 
 ![With br](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.08.22%20PM.png)
+
+If I building a web page is really a hard work and I want to emphasize it to others. How can I do?
+The `<em>` and `<strong>`tags might fulfill your need. The differences is `<em>` emphasizes content with _italic_ and `<strong>` emphasizes content with **bold** type.
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>This is a title</title>
+        </head>
+        <body>
+            The born of my <em>first web page</em>.
+            It's a <strong>hard work</strong>.
+        </body>
+    </html>
+    
+Build a web page is truly a hard work.
+
+![pic](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.20.38%20PM.png)
+
 
 #### HTML Intermediate Elements
 
