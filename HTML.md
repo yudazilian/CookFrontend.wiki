@@ -1,6 +1,6 @@
-## Introduction to HTML
+# Introduction to HTML
 
-HTML is the abbreviation of **HyperText Markup Language**. It is the standard markup language to build the web pages; in other words, a language designed for browsers to read and render the elements in visible. 
+HTML is the abbreviation of **HyperText Markup Language**. It is the standard markup language to build the web pages; in other words, a language designed for browsers to read and render the elements to visible. 
 
 The appearance of the plain of html elements are boring. To make them look better, there is a tool called **Cascade Style Sheet** which allows you to style the elements whatever you want.
 
@@ -10,9 +10,9 @@ The HTML 5 has much more advanced features than HTML4. Richer Markups, Powerful 
 
 To see further information about HTML5, please click [here](https://en.wikipedia.org/wiki/HTML5) to read more information. 
 
-## HTML Markup
+# HTML Markup
 
-### Markup
+## Markup
 
 HTML consists of Markups which make it a markup language. The HTML Markup has several crucial components, including **tags**, **tags' attributes**,  **character-based data types**, **character references** and **entity references**. There is the document type declaration component which triggers standards mode rendering. (<!DOCTYPE html> is the most famous one for triggering the browsers to render HTML5.)
 
@@ -45,7 +45,7 @@ Nest structure not only shows the inheritance relation between tags but also def
 We will indent the tags with **tab** key according to the number of the parents they have. If it owns a parent, we indent it with 1 tag indentation at its beginning; if it owns two, we give it two and so forth.
 
 
-#### Elements
+### Elements
 
 From the view of the markup language, tag is a syntax. But from the view of the browsers, tag indicates an element allowing them to style it with Cascade Style Sheet or script it with Javascript.
 
@@ -55,11 +55,37 @@ There are lots of elements we can use. We can divide them into three different l
   * Intermediate
   * Advanced 
 
-##### HTML Basic Elements
+#### HTML Basic Elements
+
+In this section, we will introduce those elements:
+
+  * title
+  * paragraph
+  * headings
+  * list
+  * link
+  * images
+  * table
+  * form
+  * Applications
+
+##### Title
+
+    <head>
+        <title>This is a title</html>
+    </head>
+    <body>
+        ....
+    </body>
+
+The head element is before the body element. The head contains the **about** information of the page; in contrast, the body contains the **information** page wants to display.
+
+Element title is always inside the head element. It is charge with displaying the title of the web page. There are lots of about stuff you can add between head tags. But the title is the most important one everyone should not forget.
+
+With a defined title element, you can see the title's content on the browsers' page tab. (See the picture below) 
 
 
 
+#### HTML Intermediate Elements
 
-##### HTML Intermediate Elements
-
-##### HTML Advance Elements
+#### HTML Advance Elements
