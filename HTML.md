@@ -62,7 +62,7 @@ In this section, we will introduce those elements:
   * Title
   * Paragraph
   * Headings
-  * List
+  * Lists
   * Link
   * Images
   * Table
@@ -162,6 +162,75 @@ Build a web page is truly a hard work.
 
 ![pic](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.20.38%20PM.png)
 
+##### Headings
+
+Heading are often used for marking the title of the articles or paragraphs. There are 6 types for heading: `<h6>..</h6>` `<h5>...</h5>` `<h4>...</h4>` `<h3>...</h3>` `<h2>...</h2>` `<h1>...</h1>`. The bigger the heading number, the smaller its font-size be.
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+	    <title>About heading</title>
+        </head>
+        <body>
+	    <h6>I am h6</h6>
+	    <h5>I am h5</h5>
+	    <h4>I am h4</h4>
+	    <h3>I am h3</h3>
+	    <h2>I am h2</h2>	
+	    <h1>I am h1</h1>
+        </body>
+    </html>
+    
+See the result:
+
+![Result](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.36.53%20PM.png)
+
+##### List
+
+HTML also provides two ways two do listing, one is `<ol>` and the other is `<ul>`. The `<ol>` is an ordered list which serializing the item with numbers or characters. The other one `<ul>` is an unordered list. The items of the list are marked with `<li>` tag.
+
+An example snippet for an ordered list:
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <ol>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>	
+            </ol>
+        </body>
+    </html>
+    
+Display an ordered list:
+
+![Result](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.53.43%20PM.png)
+
+An example snippet for an unordered list:
+
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <ol>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+                <li>Item 4</li>	
+            </ol>
+        </body>
+    </html>
+    
+Check the unorder result:
+
+![Results](https://github.com/yudazilian/CookFrontend/blob/develop/pics/Screen%20Shot%202015-06-23%20at%203.01.45%20PM.png)
 
 #### HTML Intermediate Elements
 
