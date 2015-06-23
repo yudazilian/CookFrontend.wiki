@@ -103,30 +103,46 @@ An Example code:
         </body>
     </html>
 
-We expect the text can separate into the two lines. However, here is the true fact.
+We expect the text can be separated into two paragraphs with a line-break. However, here is the true fact.
 
 ![fact](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.33.52%20PM.png)
 
 What's happening? Well, the browser don't take any notices about the spaces and line spaces. (Only a space between words is noticed by browsers.)
 
 Use `<p>text</p>` to solve the problem.
-
+    
     <!DOCTYPE html>
     <html>
         <head>
 	    <title>This is a title</title>
         </head>
         <body>
-	    <p>The born of my first web page.</p>
-	    <p>It's a hard work.</p>
+            <p>The born of my first web page.</p>
+            <p>It's a hard work.</p>
         </body>
-   </html>
-
+    </html>
+    
 Here come's the new result:
 
 ![Fixed Fact](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.45.50%20PM.png)
 
+What if I just want to make a line-break? Well, adding an <br>tag might be reach your demand.
 
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+	    <title>This is a title</title>
+        </head>
+        <body>
+	    The born of my first web page.<br>
+	    It's a hard work.
+        </body>
+    </html>
+    
+View the affect: 
+
+![With br](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%202.08.22%20PM.png)
 
 #### HTML Intermediate Elements
 
