@@ -59,14 +59,14 @@ There are lots of elements we can use. We can divide them into three different l
 
 In this section, we will introduce those elements:
 
-  * title
-  * paragraph
-  * headings
-  * list
-  * link
-  * images
-  * table
-  * form
+  * Title
+  * Paragraph
+  * Headings
+  * List
+  * Link
+  * Images
+  * Table
+  * Form
   * Applications
 
 ##### Title
@@ -83,6 +83,48 @@ The head element is before the body element. The head contains the **about** inf
 Element title is always inside the head element. It is charge with displaying the title of the web page. There are lots of about stuff you can add between head tags. But the title is the most important one everyone should not forget.
 
 With a defined title element, you can see the title's content on the browsers' page tab. (See the picture below) 
+
+![title](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.11.03%20PM.png)
+
+##### Paragraph
+
+`<p>paragraph</p>` helps to group the content into different paragraphs. What does than mean? Let's see the example code. 
+
+An Example code:
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+	    <title>This is a title</title>
+        </head>
+        <body>
+	    The born of my first web page.
+	    It's a hard work.
+        </body>
+    </html>
+
+We expect the text can separate into the two lines. However, here is the true fact.
+
+![fact](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.33.52%20PM.png)
+
+What's happening? Well, the browser don't take any notices about the spaces and line spaces. (Only a space between words is noticed by browsers.)
+
+Use `<p>text</p>` to solve the problem.
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+	    <title>This is a title</title>
+        </head>
+        <body>
+	    <p>The born of my first web page.</p>
+	    <p>It's a hard work.</p>
+        </body>
+   </html>
+
+Here come's the new result:
+
+![Fixed Fact](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%201.45.50%20PM.png)
 
 
 
