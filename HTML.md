@@ -266,6 +266,71 @@ The result of the nested list.
 
 ##### Links
 
+In HTML, we use anchor tags `<a>` to build the links on the page. 
+
+When we set up an anchor tag to link our resources, we will define the destination in the anchor's href attribute and write the description about the link in the a tag.
+
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <a href="http://www.google.com">Google</a>
+        </body>
+    </html>
+    
+![Result](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%204.55.26%20PM.png)
+
+A link does not have to link to the URL resource. It can link to any file anywhere on the web with absolute path or relative path.
+
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <a href="p.html">p</a>
+        </body>
+    </html>
+    
+When you click the p, the browser will redirect to the p.html in the folder.
+
+##### image
+
+`<img src="path-img" width="img width pixels" height="img height pixels" alt="img description" />`
+
+The img tag is to catch the image from the defined source on the web page. 
+
+The src attribute tells the browser where to find the image. The value of the src can be absolute, or relative. 
+
+The width and height attributes are necessary. Otherwise the browser will tend to calculate the size as the image loads, instead of when the page loads, which will cause the discomfort when users reading the page. (See the below example snippet and result)
+
+    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>About heading</title>
+        </head>
+        <body>
+            <img src="https://www.google.com/images/srpr/logo11w.png" width="100px" height="100px" alt="google"/>
+            <img src="https://www.google.com/images/srpr/" width="100px" height="100px" alt="google failed"/>
+        </body>
+    </html>
+    
+
+![result](https://raw.githubusercontent.com/yudazilian/CookFrontend/develop/pics/Screen%20Shot%202015-06-23%20at%205.29.38%20PM.png)
+
+The alt attribute is the alternative description which will display if the image is not loaded successfully.
+
+The img element does not enclose any content, **no closing tag** is required.
+
+What kinds of image formats are acceptable for browsers? There are lots of images formats but only three types are commonly used: jpeg (Typically used by photos), gif ( 256 colors only but maintains the original color well and allows transparent pixels) and png (a advanced version for gif, has 16 million colors and allows transparent, not supported by the older browsers).
+
+From my experience though, only jpeg and png are practical.
+
 #### HTML Intermediate Elements
 
 #### HTML Advance Elements
